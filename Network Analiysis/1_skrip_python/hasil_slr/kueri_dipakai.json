@@ -1,0 +1,16 @@
+{
+  "tahun_mulai": 2019,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"clinic information system\" OR \"clinic management system\" OR \"electronic medical record\" OR \"health information system\") AND (\"web-based\" OR \"web application\" OR \"integrated system\") AND (\"system development\" OR \"system design\" OR \"usability\" OR \"user acceptance\" OR \"implementation\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(\"clinic information system\" OR \"clinic management system\" OR \"electronic medical record\" OR \"health information system\") AND TS=(\"web-based\" OR \"web application\" OR \"integrated system\") AND TS=(\"system development\" OR \"system design\" OR \"usability\" OR \"user acceptance\" OR \"implementation\")",
+  "sciencedirect": [
+    {
+      "title": "\"clinic information system\" OR \"clinic management system\" OR \"electronic medical record\" OR \"health information system\"",
+      "qs": "(\"web-based\" OR \"web application\") AND (\"system development\" OR \"system design\" OR \"implementation\" OR \"usability\")"
+    },
+    {
+      "title": "\"outpatient clinic\" OR \"primary care\" OR \"group practice\" OR \"healthcare service management\"",
+      "qs": "(\"clinic information system\" OR \"electronic medical record\" OR \"clinic management system\") AND (\"web-based\" OR \"web application\" OR \"integrated system\")"
+    }
+  ]
+}
