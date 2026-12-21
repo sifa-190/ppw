@@ -1,0 +1,12 @@
+numpy
+scikit-learn
+networkx
+matplotlib
+python-docx
+pypdf
+streamlit
+plotly
+pandas
+requests
+beautifulsoup4
+pypdf
